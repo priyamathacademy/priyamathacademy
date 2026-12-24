@@ -2,8 +2,8 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<title>Priya Math Academy</title>
-<meta name="description" content="One-on-one online math tutoring for students worldwide: IB, A Level, IGCSE, AP, university Calculus 1, 2 and 3, SAT, TMUA and AMC.">
+<title>Priya Math Academy | One-on-One Online Math Tutoring</title>
+
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Familjen+Grotesk:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
 <style>
@@ -20,6 +20,20 @@ a{color:inherit}:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--gold);color:var(--navy);font-weight:600;text-decoration:none;border:0;border-radius:4px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<meta name="description" content="One-on-one online math tutoring with Priya for students worldwide: IB, A Level, IGCSE, AP, Calculus 1 to 3, SAT, TMUA and AMC.">
+<link rel="canonical" href="https://priyamathacademy.com/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Priya Math Academy">
+<meta property="og:title" content="Priya Math Academy">
+<meta property="og:description" content="One-on-one online math tutoring with Priya for students worldwide: IB, A Level, IGCSE, AP, Calculus 1 to 3, SAT, TMUA and AMC.">
+<meta property="og:url" content="https://priyamathacademy.com/">
+<meta property="og:image" content="https://priyamathacademy.com/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://priyamathacademy.com/#website", "url": "https://priyamathacademy.com/", "name": "Priya Math Academy", "alternateName": ["PriyaMathAcademy", "priyamathacademy.com"]}, {"@type": "EducationalOrganization", "@id": "https://priyamathacademy.com/#org", "name": "Priya Math Academy", "url": "https://priyamathacademy.com/", "logo": "https://priyamathacademy.com/logo.png", "image": "https://priyamathacademy.com/preview.png", "description": "One-on-one online math tutoring with Priya for students worldwide: IB, A Level, IGCSE, AP, Calculus 1 to 3, SAT, TMUA and AMC.", "email": "priyamathacademy@gmail.com", "foundingDate": "2008", "founder": {"@type": "Person", "name": "Priya"}, "areaServed": "Worldwide"}]}</script>
 </head>
 <body>
 <style>
@@ -210,7 +224,6 @@ const COURSES = [
   [4, 'Calc 3', 'Calculus 3', [['Topics', 'Vectors, partial derivatives, multiple integrals, and vector calculus, including Green’s and Stokes’ theorems'], ['Before you start', 'Calculus 2'], ['Good for', 'Engineering, physics and math majors']], 'calc', 'Multivariable calculus'],
 ];
 const $ = i => document.getElementById(i);
-const icon = document.createElement('link'); icon.rel = 'icon'; icon.href = document.querySelector('.logo img').src; document.head.append(icon);
 const views = [...document.querySelectorAll('.view')];
 const route = () => {
   const el = $(location.hash.slice(1)), v = el?.closest('.view') || $('home');
